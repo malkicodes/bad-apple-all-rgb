@@ -1,0 +1,8 @@
+[package]
+name = "bad-apple-all-rgb"
+version = "0.1.0"
+edition = "2024"
+default-run = "bad-apple-all-rgb"
+
+[dependencies]
+image = "0.25.9"
